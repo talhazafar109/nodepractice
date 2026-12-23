@@ -1,0 +1,15 @@
+motion:
+  ros__parameters:
+    kp_pos: 3.0
+    ki_pos: 0.0
+    kd_pos: 0.0
+    kp_theta: 4.0
+    ki_theta: 0.0
+    kd_theta: 0.0
+
+    max_speed: 1.0        # m/s
+    max_accel: 1.5        # m/s^2
+    max_omega: 3.0        # rad/s
+    max_alpha: 10.0       # rad/s^2
+
+    actuation_delay: 0.03 # s, not measured yet

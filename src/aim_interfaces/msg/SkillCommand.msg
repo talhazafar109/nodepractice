@@ -1,0 +1,19 @@
+uint8 MOVE_NONE=0
+uint8 MOVE=1
+uint8 TURN=2
+uint8 AIM=3
+uint8 INTERCEPT=4
+uint8 BALL_OFF=0
+uint8 BALL_DRIBBLE=1
+uint8 BALL_RECEIVE=2
+uint8 KICK_NONE=0
+
+uint8 robot_id
+uint8 request_id
+uint8 movement_skill
+uint8 ball_control
+uint8 kick_command
+float32 target_x
+float32 target_y
+float32 target_theta
+float32 speed

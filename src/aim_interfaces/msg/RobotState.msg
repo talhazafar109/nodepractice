@@ -1,0 +1,15 @@
+std_msgs/Header header
+uint8 robot_id
+bool our_team
+float32 x
+float32 y
+float32 theta
+float32 vx
+float32 vy
+float32 omega
+float32 age
+float32 pos_std
+float32 vel_std
+float32[4] wheel_bias
+float32[2] gyro_bias
+string[] faulty
